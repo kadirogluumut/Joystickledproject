@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <defs>
+    <style>
+      .bg { fill: #f6f8fb; }
+      .title { font: 700 34px Arial, Helvetica, sans-serif; fill: #172033; }
+      .label { font: 700 20px Arial, Helvetica, sans-serif; fill: #172033; }
+      .small { font: 600 15px Arial, Helvetica, sans-serif; fill: #172033; }
+      .arduino { fill: #1d8a6d; stroke: #0b4e3d; stroke-width: 4; }
+      .module { fill: #2f6fb0; stroke: #183d63; stroke-width: 4; }
+      .bread { fill: #ffffff; stroke: #b8c4d2; stroke-width: 4; }
+      .pin { fill: #f5c542; stroke: #8c6b00; stroke-width: 2; }
+      .wire-red { stroke: #d8342a; stroke-width: 6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .wire-black { stroke: #222831; stroke-width: 6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .wire-blue { stroke: #1f77d0; stroke-width: 6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .wire-green { stroke: #1c9b5b; stroke-width: 6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .wire-orange { stroke: #f08a24; stroke-width: 6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .wire-purple { stroke: #8656c8; stroke-width: 6; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+      .led-red { fill: #ef4444; stroke: #991b1b; stroke-width: 3; }
+      .led-yellow { fill: #facc15; stroke: #a16207; stroke-width: 3; }
+      .led-green { fill: #22c55e; stroke: #166534; stroke-width: 3; }
+      .led-blue { fill: #38bdf8; stroke: #075985; stroke-width: 3; }
+      .resistor { fill: #e9c46a; stroke: #775415; stroke-width: 3; }
+      .leg { stroke: #5d6673; stroke-width: 4; stroke-linecap: round; }
+    </style>
+  </defs>
+
+  <rect class="bg" width="1400" height="900"/>
+  <text x="700" y="55" text-anchor="middle" class="title">Joystick Controlled 4 LED Arduino Diagram</text>
+
+  <rect x="520" y="130" width="340" height="610" rx="22" class="arduino"/>
+  <text x="690" y="185" text-anchor="middle" font-family="Arial" font-size="34" font-weight="700" fill="#ffffff">ARDUINO UNO</text>
+  <rect x="610" y="250" width="160" height="90" rx="8" fill="#145544" stroke="#08392d" stroke-width="3"/>
+  <text x="690" y="305" text-anchor="middle" font-family="Arial" font-size="20" font-weight="700" fill="#ffffff">ATmega328P</text>
+
+  <circle cx="520" cy="260" r="10" class="pin"/><text x="490" y="266" text-anchor="end" class="small">5V</text>
+  <circle cx="520" cy="310" r="10" class="pin"/><text x="490" y="316" text-anchor="end" class="small">GND</text>
+  <circle cx="520" cy="380" r="10" class="pin"/><text x="490" y="386" text-anchor="end" class="small">A0</text>
+  <circle cx="520" cy="430" r="10" class="pin"/><text x="490" y="436" text-anchor="end" class="small">A1</text>
+
+  <circle cx="860" cy="290" r="10" class="pin"/><text x="890" y="296" class="small">D2 Up LED</text>
+  <circle cx="860" cy="360" r="10" class="pin"/><text x="890" y="366" class="small">D3 Down LED</text>
+  <circle cx="860" cy="430" r="10" class="pin"/><text x="890" y="436" class="small">D4 Left LED</text>
+  <circle cx="860" cy="500" r="10" class="pin"/><text x="890" y="506" class="small">D5 Right LED</text>
+  <circle cx="860" cy="620" r="10" class="pin"/><text x="890" y="626" class="small">GND</text>
+
+  <rect x="90" y="230" width="300" height="330" rx="18" class="module"/>
+  <text x="240" y="280" text-anchor="middle" font-family="Arial" font-size="30" font-weight="700" fill="#ffffff">JOYSTICK</text>
+  <circle cx="230" cy="410" r="72" fill="#202938" stroke="#0f172a" stroke-width="5"/>
+  <circle cx="230" cy="410" r="34" fill="#6b7280" stroke="#111827" stroke-width="4"/>
+  <circle cx="390" cy="320" r="9" class="pin"/><text x="415" y="326" class="small">VCC</text>
+  <circle cx="390" cy="370" r="9" class="pin"/><text x="415" y="376" class="small">GND</text>
+  <circle cx="390" cy="420" r="9" class="pin"/><text x="415" y="426" class="small">VRx</text>
+  <circle cx="390" cy="470" r="9" class="pin"/><text x="415" y="476" class="small">VRy</text>
+
+  <rect x="1010" y="175" width="300" height="540" rx="18" class="bread"/>
+  <text x="1160" y="225" text-anchor="middle" class="label">LED Section</text>
+
+  <circle cx="1085" cy="290" r="24" class="led-red"/><line x1="1085" y1="314" x2="1085" y2="330" class="leg"/>
+  <rect x="1045" y="330" width="80" height="20" rx="5" class="resistor"/><text x="1145" y="296" class="small">Up LED</text>
+
+  <circle cx="1085" cy="360" r="24" class="led-yellow"/><line x1="1085" y1="384" x2="1085" y2="400" class="leg"/>
+  <rect x="1045" y="400" width="80" height="20" rx="5" class="resistor"/><text x="1145" y="366" class="small">Down LED</text>
+
+  <circle cx="1085" cy="430" r="24" class="led-green"/><line x1="1085" y1="454" x2="1085" y2="470" class="leg"/>
+  <rect x="1045" y="470" width="80" height="20" rx="5" class="resistor"/><text x="1145" y="436" class="small">Left LED</text>
+
+  <circle cx="1085" cy="500" r="24" class="led-blue"/><line x1="1085" y1="524" x2="1085" y2="540" class="leg"/>
+  <rect x="1045" y="540" width="80" height="20" rx="5" class="resistor"/><text x="1145" y="506" class="small">Right LED</text>
+
+  <path d="M390 320 C455 320, 470 260, 520 260" class="wire-red"/>
+  <path d="M390 370 C455 370, 470 310, 520 310" class="wire-black"/>
+  <path d="M390 420 C455 420, 470 380, 520 380" class="wire-blue"/>
+  <path d="M390 470 C455 470, 470 430, 520 430" class="wire-green"/>
+
+  <path d="M860 290 C930 290, 980 290, 1061 290" class="wire-orange"/>
+  <path d="M860 360 C930 360, 980 360, 1061 360" class="wire-purple"/>
+  <path d="M860 430 C930 430, 980 430, 1061 430" class="wire-green"/>
+  <path d="M860 500 C930 500, 980 500, 1061 500" class="wire-blue"/>
+  <path d="M1085 350 L1085 620 L860 620" class="wire-black"/>
+  <path d="M1085 420 L1085 620" class="wire-black"/>
+  <path d="M1085 490 L1085 620" class="wire-black"/>
+  <path d="M1085 560 L1085 620" class="wire-black"/>
+
+  <rect x="95" y="785" width="1210" height="70" rx="12" fill="#ffffff" stroke="#c9d4e1" stroke-width="3"/>
+  <text x="120" y="825" class="small">Each LED: Arduino pin -> long leg (+), short leg (-) -> 220 ohm resistor -> GND.</text>
+</svg>
